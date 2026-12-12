@@ -151,24 +151,9 @@ chmod -R 775 Code/uploads
 
 ---
 
-## 🎥 Demo Videos
+## 🎥 Demo Videos & 📸 Screenshots
 
-| Video | File |
-|---|---|
-| Admin dashboard testing | [media/admin testing.wmv](media/admin%20testing.wmv) |
-| Database testing | [media/database testing.wmv](media/database%20testing.wmv) |
-
-> GitHub does not play `.wmv` files in the browser. Download them and open with VLC or Windows Media Player.
-
----
-
-## 📸 Screenshots
-
-### Register
-![Register Page](media/register.jpg)
-
-### Login
-![Login Page](media/login.jpg)
+https://drive.google.com/drive/folders/1Yi8rNc4d8WXXwFqgfHVQAOkqZRxqdlvL?usp=drive_link
 
 ---
 
